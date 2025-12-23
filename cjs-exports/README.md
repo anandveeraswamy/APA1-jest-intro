@@ -11,7 +11,7 @@ This folder contains a minimal Jest testing setup using CommonJS modules. Follow
 
 ### 1. Initialize Your Project
 
-Create a new directory and initialize a Node.js project:
+Change directory 'cjs-exports' and initialize a Node.js project:
 
 ```bash
 cd cjs-exports
