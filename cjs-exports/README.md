@@ -14,7 +14,6 @@ This folder contains a minimal Jest testing setup using CommonJS modules. Follow
 Create a new directory and initialize a Node.js project:
 
 ```bash
-mkdir cjs-exports
 cd cjs-exports
 npm init -y
 ```
@@ -28,6 +27,7 @@ npm install --save-dev jest
 ```
 
 ### 3. Configure the Test Script
+(This has already been done for you)
 
 Edit your `package.json` to add a test script:
 
@@ -40,6 +40,7 @@ Edit your `package.json` to add a test script:
 ```
 
 ### 4. Create Your Source Code
+(This has already been done for you)
 
 Create a file `sum.js` with a simple function:
 
@@ -52,6 +53,7 @@ module.exports = sum;
 ```
 
 ### 5. Write Your Test
+(This has already been done for you)
 
 Create a test file `sum.test.js`:
 

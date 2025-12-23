@@ -14,7 +14,6 @@ This folder contains a minimal Jest testing setup using ES Modules (ESM). Follow
 Create a new directory and initialize a Node.js project:
 
 ```bash
-mkdir esm-exports
 cd esm-exports
 npm init -y
 ```
@@ -28,6 +27,7 @@ npm install --save-dev jest
 ```
 
 ### 3. Configure for ES Modules
+(This has already been done for you)
 
 Edit your `package.json` to enable ES Modules and configure the test script:
 
@@ -43,6 +43,7 @@ Edit your `package.json` to enable ES Modules and configure the test script:
 **Important**: The `"type": "module"` field enables ES Module syntax in your project.
 
 ### 4. Create Jest Configuration (Optional)
+(This has already been done for you)
 
 Create a `jest.config.cjs` file (note the `.cjs` extension):
 
@@ -55,6 +56,7 @@ module.exports = {
 **Note**: Jest configuration must use CommonJS (`.cjs`) even when your project uses ESM.
 
 ### 5. Create Your Source Code
+(This has already been done for you)
 
 Create a file `sum.js` with a simple function using ES Module export:
 
@@ -65,6 +67,7 @@ export function sum(a, b) {
 ```
 
 ### 6. Write Your Test
+(This has already been done for you)
 
 Create a test file `sum.test.js` using ES Module import:
 
